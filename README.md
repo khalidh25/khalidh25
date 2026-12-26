@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Khalid Hussain 👋
 
-<!--
-**khalidh25/khalidh25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BS Software Engineering student at the University of Larkano
 
-Here are some ideas to get you started:
+📍 From **Larkano, Sindh, Pakistan**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a BS Software Engineering student at the **University of Larkano**, building my foundations in programming and software development. I am currently learning **C++, Java, Swift & Python**, and I am interested in **AI in Education** — exploring how artificial intelligence can make learning better and more accessible for everyone.
+
+## 🚀 About Me
+
+- 🎓 BS Software Engineering student at the University of Larkano
+- 🌱 Currently learning **C++, Java, Swift & Python**
+- 🤖 Interested in **AI in Education**
+- 📍 Based in Larkano, Sindh, Pakistan
+- 💡 Passionate about technology, programming and learning new skills
+
+## 🛠️ Skills
+
+- **C++** — programming fundamentals and problem-solving
+- **Java** — object-oriented programming
+- **Swift** — iOS app development
+- **Python** — programming and problem-solving
+- **Software Engineering** — core concepts and development practices
+- **AI in Education** — exploring AI applications in learning
+
+## 🌐 Portfolio
+
+Visit my portfolio website: [https://khalidh25.github.io/khalid-portfolio/](https://khalidh25.github.io/khalid-portfolio/)
+
+## 🔗 Connect With Me
+
+- **Portfolio:** [khalidh25.github.io/khalid-portfolio](https://khalidh25.github.io/khalid-portfolio/)
+- **GitHub:** [github.com/khalidh25](https://github.com/khalidh25)
+- **LinkedIn:** [linkedin.com/in/khalid-hussain-425950436](https://www.linkedin.com/in/khalid-hussain-425950436)
+
+---
+
+⭐ Thanks for visiting my profile!
